@@ -1,11 +1,21 @@
-# CRAFT platform (compact deploy build of UPDATE_200)
+# CRAFT platform (compact deploy build of UPDATE_203)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 501 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 503 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 203
+- **EMOJI DECODER: the host decides about clue letters.** The empty answer boxes (one per letter) always show, on every difficulty, and **no clue letters appear automatically by default**. New setting Hints > "Reveal clue letters automatically" (OFF by default); switch it on to get the timed letter reveals. Details: `CHANGES_UPDATE_203.md`.
+
+## Still included from 202
+## (older) What's new in 202
+- **EMOJI DECODER:** all the emojis of a puzzle are always shown on ONE single row, shrinking to fit the screen when there are many. Details: `CHANGES_UPDATE_202.md`.
+
+## What's new in 201
+- **New Autopilot defaults:** first game = random from the games that can be voted for; voting 45 s; 15 minutes per game, and when the time is up the running round is finished before the vote starts; the most-voted game starts after a 5 s countdown. Saved setups keep their own values (use Reset to defaults once). Details: `CHANGES_UPDATE_201.md`.
 
 ## What's new in 200
 - **EMOJI DECODER:** the box around the emojis is gone - the emojis stand on their own.
