@@ -1,11 +1,26 @@
-# CRAFT platform (compact deploy build of UPDATE_195)
+# CRAFT platform (compact deploy build of UPDATE_200)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 496 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 501 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 200
+- **EMOJI DECODER:** the box around the emojis is gone - the emojis stand on their own.
+- **Every game now has an Appearance (palette) button in the top toolbar**, so the host can change colors / looks without opening Settings. Same choices as Settings > Appearance (10 plain colors + 30 looks), shared by the whole platform. TEAM ARENA now follows the chosen appearance too. Details: `CHANGES_UPDATE_200.md` inside the pack.
+
+## Still included from 199 (repair Part 8, division 3: Blossom + Boxdle)
+- **Both games: a word inside a chat line now counts** ("its flower", "flower lol", "#flower", "flower 🔥"). A line with two real words or a long sentence is still ignored.
+- **Boxdle:** Disconnect / leaving Live mode / pressing Connect again now really cancels a running connect (before, retries kept going and two could run at once); every failed attempt is closed.
+- **Blossom:** the last failed TikTok attempt is closed too. Details: `CHANGES_UPDATE_199.md` inside the pack. Test file: `autopilot-tests/part8/div3-blossom-boxdle.mjs`.
+
+## What's new in 198 (result windows close - games 30-100)
+- **Every round-end window (answer / winner / leaderboard) now has an X at the top right, and a tap or click anywhere on it closes it** (Esc too). Closed means closed: it no longer pops back up within a fraction of a second, and the leaderboard that would follow it in that round stays away too. The next round shows its windows again.
+- **Automatic closing follows your settings**: the winner/answer window after "Seconds the result window stays on screen", the leaderboard after its own seconds (it no longer stays through the break).
+- Covers Word Shuffle, Hangman and all 66 arcade games, plus Blossom (new X + tap anywhere) and Memory (tap anywhere). Details: `CHANGES_UPDATE_198.md` inside the pack.
+- **Default round timer is now 20 seconds** for Word Shuffle, Emoji Decoder, Missing Vowels, Odd One Out, Math Frenzy, Speed Typer, Simon Chat, Riddle Night, Name It and Trivia Rush (a setting you already saved as default still wins).
 
 ## What's new in 195 (repair Part 8, division 2: Word Shuffle + Hangman)
 - **Both games: the answer inside a chat line now wins.** "its pizza", "i think pizza", "guess: pizza", "pizza lol", "pizza lah", "#pizza", "pizza 🔥" were all wrong before (only the exact text counted). Lines with another real word ("pizza pasta") or long sentences are still ignored. In **Hangman** a single letter still counts only when the whole message is that letter; a message that was just a digit ("5") is no longer counted as a wrong letter.
