@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_203)
+# CRAFT platform (compact deploy build of UPDATE_204)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,8 +7,11 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 503 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 203
-- **EMOJI DECODER: the host decides about clue letters.** The empty answer boxes (one per letter) always show, on every difficulty, and **no clue letters appear automatically by default**. New setting Hints > "Reveal clue letters automatically" (OFF by default); switch it on to get the timed letter reveals. Details: `CHANGES_UPDATE_203.md`.
+## What's new in 204
+- **HANGMAN:** the box around the letter tiles is smaller; letter tile size is now a setting (XS / **S default** / M / L / XL / Auto); one- and two-word answers stay on ONE row (two rows only when really necessary, never more); new host rules: single-letter tries on/off, wrong-letter limit, free starting letters, letter cooldown, most words per answer. Details: `CHANGES_UPDATE_204.md`.
+
+## Still included from 203
+- **EMOJI DECODER:** empty answer boxes always show; clue letters appear automatically only if the host switches "Reveal clue letters automatically" on (OFF by default). Details: `CHANGES_UPDATE_203.md`.
 
 ## Still included from 202
 ## (older) What's new in 202
