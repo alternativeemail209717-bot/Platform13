@@ -1,13 +1,17 @@
-# CRAFT platform (compact deploy build of UPDATE_215)
+# CRAFT platform (compact deploy build of UPDATE_216)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 516 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 517 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 215
+## What's new in 216
+- **FINDLE:** the dashed letter-length lines (under the letter grid) are moved up toward the puzzle box by 50% of the empty space between them. Details: `CHANGES_UPDATE_216.md`.
+
+## Still included from 215
+## (older) What's new in 215
 - **CITYDLE, TOWNDLE and FIXLE:** the guess tiles are now 30% bigger than in 214.
 - **HANGMAN:** the answer (question) tiles are moved up by 50% of the empty space between the hanging man and the tiles. Details: `CHANGES_UPDATE_215.md`.
 
