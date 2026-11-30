@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_207)
+# CRAFT platform (compact deploy build of UPDATE_208)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,11 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 503 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 207
+## What's new in 208
+- **HANGMAN:** the A-Z letter keys are OFF by default (the host can switch them on in Settings > Tiles & screen). The letters the audience found that are in the answer now show in green, in their own row above the red wrong letters. Details: `CHANGES_UPDATE_208.md`.
+
+## Still included from 207
+## (older) What's new in 207
 - **HANGMAN:** no box around the letter tiles; the "oops - tries are unlimited" counter is removed; the category banner shows only the centred category name. Details: `CHANGES_UPDATE_207.md`.
 
 ## Still included from 206 / 205 / 204 / 203
