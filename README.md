@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_212)
+# CRAFT platform (compact deploy build of UPDATE_214)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,15 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 513 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 212
+## What's new in 214
+- **CITYDLE, TOWNDLE and FIXLE:** the guess tiles are now 50% smaller. Details: `CHANGES_UPDATE_214.md`.
+
+## Still included from 213
+## (older) What's new in 213
+- **HANGMAN:** the green letters (found) and the red letters (wrong) are now 50% larger. Details: `CHANGES_UPDATE_213.md`.
+
+## Still included from 212
+## (older) What's new in 212
 - **MISSING VOWELS:** the bottom of the letter tiles is no longer cut off; the letter-count line under the tiles and the icon before the category name are removed. Details: `CHANGES_UPDATE_212.md`.
 
 ## Still included from 211
