@@ -1,18 +1,22 @@
-# CRAFT platform (compact deploy build of UPDATE_217)
+# CRAFT platform (compact deploy build of UPDATE_218)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 517 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 519 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 217
-- **MATH FRENZY:** the "🧠 level · type the number" label is removed; the question is always on one single row (it only uses 2 rows, at most 3, when one row would be too small to read). Details: `CHANGES_UPDATE_217.md`.
+## What's new in 218
+- **MATH FRENZY:** the spare toolbar button is now a difficulty button (🟢 🟡 🟠 🔴): tap it and pick Easy / Medium / Hard / Insane without opening Settings. Details: `CHANGES_UPDATE_218.md`.
+
+## Still included from 217
+## (older) What's new in 217
+- **MATH FRENZY:** the "🧠 level · type the number" label is removed; the question is always on one single row (it only uses 2 rows, at most 3, when one row would be too small to read). Details: `CHANGES_UPDATE_218.md`.
 
 ## Still included from 216
 ## (older) What's new in 216
-- **FINDLE:** the dashed letter-length lines (under the letter grid) are moved up toward the puzzle box by 50% of the empty space between them. Details: `CHANGES_UPDATE_217.md`.
+- **FINDLE:** the dashed letter-length lines (under the letter grid) are moved up toward the puzzle box by 50% of the empty space between them. Details: `CHANGES_UPDATE_218.md`.
 
 ## Still included from 215
 ## (older) What's new in 215
