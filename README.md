@@ -1,13 +1,25 @@
-# CRAFT platform (compact deploy build of UPDATE_208)
+# CRAFT platform (compact deploy build of UPDATE_211)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 503 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 512 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 208
+## What's new in 211
+- **MISSING VOWELS:** the category name is 50% larger; the sentences "PUT THE VOWELS BACK" and "A E I O U ARE MISSING" are removed. Details: `CHANGES_UPDATE_211.md`.
+
+## Still included from 210
+## (older) What's new in 210
+- **MISSING VOWELS:** the letter tiles never overflow. One or two words are always on ONE single row (the tiles shrink to fit); three or more words use one row if readable, otherwise 2 rows, and at most 3 rows; a word is never split between rows. Other games are unchanged. Details: `CHANGES_UPDATE_211.md`.
+
+## Still included from 209
+## (older) What's new in 209
+- **MISSING VOWELS:** the round-end windows (winner, answer, top scorer, leaderboard) are now compact like BLINDLE's: max 380 px wide, always inside the phone screen, fonts that follow the screen height, long names / answers wrap or shrink, and no overflow or sideways scrolling. Other games are unchanged. Details: `CHANGES_UPDATE_211.md`.
+
+## Still included from 208
+## (older) What's new in 208
 - **HANGMAN:** the A-Z letter keys are OFF by default (the host can switch them on in Settings > Tiles & screen). The letters the audience found that are in the answer now show in green, in their own row above the red wrong letters. Details: `CHANGES_UPDATE_208.md`.
 
 ## Still included from 207
