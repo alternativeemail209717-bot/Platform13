@@ -1,13 +1,17 @@
-# CRAFT platform (compact deploy build of UPDATE_182)
+# CRAFT platform (compact deploy build of UPDATE_183)
 
 Same 6-file layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 479 files`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 481 files`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 182
+## What's new in 183
+- **One display size on every Android phone (HONOR X9D / X9B / 600S and others).** A shared `device-fit.js` (loaded first on every game, the HOME page and the shell) gives every phone the same layout: same proportions whatever the screen shape or Android "Display size", and the same compact / roomy layout mode in every game. One viewport tag everywhere (no pinch-zoom or shrink-to-fit), and the shell no longer changes scale 1.5 s late. Landscape, tablets and computers are unchanged; if a browser ignores the fixed width the old behaviour comes back by itself.
+  Host tools (add to the address once): `?fitdebug=1` shows a small size read-out on the phone, `?fitw=400` forces the layout width (smaller = bigger game), `?fitw=auto` resets, `?fit=off` / `?fit=on` switch it off / on. Use the in-game full-screen button and keep Chrome's "Desktop site" OFF for the most consistent result. Details: `CHANGES_UPDATE_183.md`.
+
+## Still included from 182
 - **Riddle Night: 326 riddles, now also in Bahasa Melayu (Malaysia).** 197 English riddles (was 55) and 129 new Malay riddles (Malaysian food, places, folk tales, traditions, word play and logic). No two riddles share an answer, nothing repeats until the whole bank has been used, and three challenge tiers (fair / tricky / hard) follow the Difficulty setting. New **Riddle language** setting: English / Bahasa Melayu / Both. Malay answers accept *-lah* and *seekor / si / sebuah*. Details: `CHANGES_UPDATE_182.md`.
 
 ## Still included from 181
