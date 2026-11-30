@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_206)
+# CRAFT platform (compact deploy build of UPDATE_207)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,11 +7,11 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 503 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 206
-- **HANGMAN:** no time limit by default (a round ends when solved, given up or skipped; the host can still set a limit in Settings > Round timing); the CATEGORY banner is strictly one row; the A-Z keys are always 2 rows of 13. Details: `CHANGES_UPDATE_206.md`.
+## What's new in 207
+- **HANGMAN:** no box around the letter tiles; the "oops - tries are unlimited" counter is removed; the category banner shows only the centred category name. Details: `CHANGES_UPDATE_207.md`.
 
-## Still included from 205 / 204 / 203
-- HANGMAN: tile box at half of its original height (205); tile size S default, one-row answers, new host rules (204). EMOJI DECODER: clue letters only if the host switches them on (203).
+## Still included from 206 / 205 / 204 / 203
+- HANGMAN: no time limit by default, one-row category, 2 x 13 keys (206); tile area half height (205); tile size S, one-row answers, new host rules (204). EMOJI DECODER: clue letters only if the host allows (203).
 
 ## Still included from 202
 ## (older) What's new in 202
