@@ -1,13 +1,63 @@
-# CRAFT platform (compact deploy build of UPDATE_183)
+# CRAFT platform (compact deploy build of UPDATE_194)
 
-Same 6-file layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 481 files`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 492 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 183
+## What's new in 194 (repair Part 8, division 1: Sudoku + Memory)
+- **Sudoku:** every puzzle now has exactly one solution. Before, most puzzles had several (11 of 40 very easy ... 40 of 40 hard and harder), so a viewer could type a digit that fits and still be marked wrong. Extreme and Extremely hard use the fewest clues that keep the puzzle fair (usually 21-25 instead of 23 / 20). The puzzle bank fills in the background so start-up stays fast. Viewer chat is now ignored unless the mode is Live (before, an open connection in Test / Offline still changed the board).
+- **Memory:** only short card lines flip cards - "1 5", "card 1 and 5", "no. 3 & 8", "#3 #8". Ordinary chat ("I have 2 cats and 3 dogs", "3:45 pm", "20 + 5", "1 2 3") no longer flips real cards.
+- **Both games:** Disconnect now cancels a waiting TikTok retry (before, a second attempt started by itself), the quick retries after a failed first attempt now really run (before the screen said "Retry 1 of 3" but nothing happened), failed attempts are closed, and a connection that finishes after Disconnect is closed. Details: `CHANGES_UPDATE_194.md`. Tests: `autopilot-tests/part8/div1-sudoku-memory.mjs`.
+
+## Still included from 193 (repair Part 7, division 4: Twistle + Contexto)
+- **Contexto:** the guess is now found inside a short chat line - "its ocean", "i think sea", "wow ocean", "!g sea" all read as the right word (before only the FIRST word was read, so "its ocean" counted as "its" and could not win). Greetings alone ("hello", "hi", "lol", "hi everyone") are no longer guesses unless they are the secret word. If the next round cannot be built, Auto next round retries every 10 s (up to 6 times) instead of leaving the stream on the finished round.
+- **Twistle:** "crane lah", "its crane", "i think crane", "guess: crane", "crane lol" now count (before only a single word did); the secret word is never treated as filler. A failed TikTok connect attempt is closed before the retry. The host's "set secret word" must be a real word. Details: `CHANGES_UPDATE_193.md`. Tests: `autopilot-tests/geography/div4-twistle-contexto.mjs`.
+
+## Still included from 192 (repair Part 7, division 3: Findle + Crossdle)
+- **Crossdle:** about 25 secret words (first, maybe, other, about, every, think ...) could never be solved from chat - fixed. "guess: apple", "maybe plant", "I think plant" now work. Everyday chat words (love, this, nice, yang, bukan ...) no longer become guesses at 4 / 6+ letters. If the online word list cannot be downloaded, the game now uses the ~275,000-word list bundled with the install and retries the download every 3 minutes (before: only ~3,400 words until the next restart).
+- **Findle:** "Mango!", "mango 🔥", "mango lah", "its mango" now find MANGO (before only the exact word counted). The grid stays at the chosen size far more often (before, about 1 round in 10 was bigger). Disconnect now cancels a waiting TikTok retry, and a connection that drops during a LIVE reconnects by itself. Details: `CHANGES_UPDATE_192.md`. Tests: `autopilot-tests/geography/div3-findle-crossdle.mjs`.
+
+## Still included from 191 (repair Part 7, division 2: Citydle + Towndle)
+- **Citydle:** everyday chat words ("man", "are", "hit", "la" ...) no longer count as city guesses (type them with the country, e.g. "man ivory coast"); cities that were listed twice (Lexington, Lincoln, Burlington, Jackson, Aurangabad, Ushuaia) are now one city so the plain name can win; "I think paris" / "its paris lah" are understood.
+- **Towndle:** **KB** (Kota Bharu) and **KT** (Kuala Terengganu) work; filler words around a place name are ignored ("ipoh lah", "kuantan ke?", "its ipoh", "i think kota bharu"). Details: `CHANGES_UPDATE_191.md`. Tests: `autopilot-tests/geography/`.
+
+## Still included from 190 (repair Part 7, division 1: Flagle + Travle)
+- **Flagle:** a correct answer inside a sentence is no longer read as the wrong country ("north korea" was South Korea, "papua new guinea" was Guinea), and switching mode during the pause between rounds no longer starts a second round that replaces the new one.
+- **Travle:** chat guesses with punctuation, accents, emoji or a few extra words now count ("germany!", "it's germany", "Türkiye", "holland"); the longest name wins ("south sudan" is never "sudan"); a failed TikTok connect attempt is closed before the retry. Details: `CHANGES_UPDATE_190.md`. Tests: `autopilot-tests/geography/`.
+
+## Still included from 189 (repair Part 6: the 12 word-clue games + shared word lists)
+- **"Word idea" hints now always fit the board** in Wordle, Codedle, Rangedle, Shapedle, Forbackle and Shiftle (before, most suggestions were rejected when typed).
+- **English word list:** the bundled `word-list` package is now an offline fallback (~275,000 words) and the GitHub list is retried every 3 minutes, so a failed download no longer leaves the games with only ~8,600 words.
+- **Textle** accepts its own long answers as guesses; **tiny difficulty tiers** no longer repeat the same few answers. Details: `CHANGES_UPDATE_189.md`. Tests: `autopilot-tests/word-games/`.
+
+## Still included from 188 (repair Part 5: health check + self-test)
+- **`/api/autopilot/health`**: one page that says whether the autopilot is ready - start-up state, games switched on, stage page open, TikTok link, a real disk-write test (and whether the disk survives redeploys), and the English / Crossdle word lists (loaded, downloading or built-in fallback). Each line is `ok`, `warn` or `bad`. It also answers while the server is still starting and contains no keys or usernames.
+- **Test harness in the new `autopilot-tests/` folder** (commit it next to `start.js`): `node autopilot-tests/run.mjs` tests the code in `app.pack` offline; add `--url https://YOUR-SITE.onrender.com` to also check the running server. Run it after every update. Details: `CHANGES_UPDATE_188.md` and `autopilot-tests/README.md`.
+
+## Still included from 187 (repair Part 4: Stage page)
+- **A dead game frame no longer stays on the stream.** The stage notices when the game page failed to load (server error page, blank page, never finished loading, platform script never started), shows "reloading (1/3)..." and reloads it up to 3 times with a growing wait.
+- **After 3 failed reloads the server skips the game** (logged in plain words in the autopilot log) and the game is kept out of the choices for 10 minutes. Details: `CHANGES_UPDATE_187.md`.
+
+## Still included from 186 (repair Part 3: Autopilot control panel)
+- **No more blank panel while the server wakes up.** The panel shows "Server starting..." and retries by itself (with a **Retry now** button and a link to the server status), instead of staying empty.
+- **Live updates reconnect by themselves.** If the connection drops or the server restarts, a banner says so and the panel reconnects; a quiet "ping" from the server detects connections that died silently.
+- **Offline handling and clear messages.** A banner shows when the device is offline; buttons say what is wrong in plain words instead of "Failed to fetch". Unsaved changes are kept. Details: `CHANGES_UPDATE_186.md`.
+
+## Still included from 185 (repair Part 2: saved autopilot setup)
+- **Your autopilot setup now survives redeploys.** Two ways (details: `CHANGES_UPDATE_185.md`):
+  1. **Persistent disk (best):** in Render add a Disk mounted at `/var/data` and set `PERSIST_DIR=/var/data` (detected by itself when the folder exists). Autopilot setup, Records, game defaults and HOME cards all survive.
+  2. **Shipped setup file:** in `/autopilot/` -> Setups -> Download my setup file, rename it `autopilot-setup.json` and put it in the **`data/` folder next to `start.js`** in GitHub. (Before 185 this file was never read - this is the bug fixed.) Settings you save on the server after that are lost at the next redeploy unless you use the disk.
+- The log line `[autopilot] setup loaded from: ...` tells you which one was used.
+
+## Still included from 184 (repair Part 1: start-up)
+- **No more error page while the server wakes up.** The port now opens first; pages show a "Server starting..." screen that reloads by itself, and `GET /api/startup-status` (or `/healthz`) shows exactly what is loading.
+- **Word lists load in the background.** Start-up waits at most `WORDLIST_WAIT_SECONDS` (default 20, `0` = never wait) for them instead of the old 1-2 minutes; built-in lists answer until the full lists arrive.
+- **One broken game can no longer stop the platform.** Each game loads in its own guarded step; a failed one is skipped, logged, and shows a "could not start" page while the others run. Details: `CHANGES_UPDATE_184.md`.
+
+## Still included from 183
 - **One display size on every Android phone (HONOR X9D / X9B / 600S and others).** A shared `device-fit.js` (loaded first on every game, the HOME page and the shell) gives every phone the same layout: same proportions whatever the screen shape or Android "Display size", and the same compact / roomy layout mode in every game. One viewport tag everywhere (no pinch-zoom or shrink-to-fit), and the shell no longer changes scale 1.5 s late. Landscape, tablets and computers are unchanged; if a browser ignores the fixed width the old behaviour comes back by itself.
   Host tools (add to the address once): `?fitdebug=1` shows a small size read-out on the phone, `?fitw=400` forces the layout width (smaller = bigger game), `?fitw=auto` resets, `?fit=off` / `?fit=on` switch it off / on. Use the in-game full-screen button and keep Chrome's "Desktop site" OFF for the most consistent result. Details: `CHANGES_UPDATE_183.md`.
 
