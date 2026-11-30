@@ -1,13 +1,19 @@
-# CRAFT platform (compact deploy build of UPDATE_194)
+# CRAFT platform (compact deploy build of UPDATE_195)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 492 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 496 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 194 (repair Part 8, division 1: Sudoku + Memory)
+## What's new in 195 (repair Part 8, division 2: Word Shuffle + Hangman)
+- **Both games: the answer inside a chat line now wins.** "its pizza", "i think pizza", "guess: pizza", "pizza lol", "pizza lah", "#pizza", "pizza 🔥" were all wrong before (only the exact text counted). Lines with another real word ("pizza pasta") or long sentences are still ignored. In **Hangman** a single letter still counts only when the whole message is that letter; a message that was just a digit ("5") is no longer counted as a wrong letter.
+- **Word Shuffle:** another answer of the same category made of the same letters now wins (LEMON / MELON, HERA / RHEA, ASMARA / SAMARA - 866 groups in 33 categories), as long as it fits the shown puzzle (same word lengths; same first letter when "keep the first letter" is on). The winner window shows the word that was typed. Categories and data are unchanged.
+- **Hangman:** update 177's "one category per answer" rule was checked on the running game's real database - it works (160 categories, 0 shared answers), so nothing was changed there; a test now guards it.
+- **Both games: a failed TikTok attempt is closed.** Before, while you were not live, a new attempt started every 15 s and the old ones stayed open; a connection that finished after it was given up could show "connected". Details: `CHANGES_UPDATE_195.md`. Tests: `autopilot-tests/part8/div2-wordshuffle-hangman.mjs`.
+
+## Still included from 194 (repair Part 8, division 1: Sudoku + Memory)
 - **Sudoku:** every puzzle now has exactly one solution. Before, most puzzles had several (11 of 40 very easy ... 40 of 40 hard and harder), so a viewer could type a digit that fits and still be marked wrong. Extreme and Extremely hard use the fewest clues that keep the puzzle fair (usually 21-25 instead of 23 / 20). The puzzle bank fills in the background so start-up stays fast. Viewer chat is now ignored unless the mode is Live (before, an open connection in Test / Offline still changed the board).
 - **Memory:** only short card lines flip cards - "1 5", "card 1 and 5", "no. 3 & 8", "#3 #8". Ordinary chat ("I have 2 cats and 3 dogs", "3:45 pm", "20 + 5", "1 2 3") no longer flips real cards.
 - **Both games:** Disconnect now cancels a waiting TikTok retry (before, a second attempt started by itself), the quick retries after a failed first attempt now really run (before the screen said "Retry 1 of 3" but nothing happened), failed attempts are closed, and a connection that finishes after Disconnect is closed. Details: `CHANGES_UPDATE_194.md`. Tests: `autopilot-tests/part8/div1-sudoku-memory.mjs`.
