@@ -1,22 +1,26 @@
-# CRAFT platform (compact deploy build of UPDATE_218)
+# CRAFT platform (compact deploy build of UPDATE_220)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 519 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 524 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 218
-- **MATH FRENZY:** the spare toolbar button is now a difficulty button (🟢 🟡 🟠 🔴): tap it and pick Easy / Medium / Hard / Insane without opening Settings. Details: `CHANGES_UPDATE_218.md`.
+## What's new in 219
+- **TRIVIA RUSH:** the upgrades from the 209 folder are merged in: 15 trivia categories, 655 new questions in easy / medium / hard tiers, a new "Trivia category" setting (Mixed / All categories / one category) and the Difficulty setting now picks the tier. Nothing else from 209 was taken. Details: `CHANGES_UPDATE_219.md`, `CHANGES_UPDATE_209_TRIVIA_RUSH.md`.
+
+## Still included from 218
+## (older) What's new in 218
+- **MATH FRENZY:** the spare toolbar button is now a difficulty button (🟢 🟡 🟠 🔴): tap it and pick Easy / Medium / Hard / Insane without opening Settings. Details: `CHANGES_UPDATE_219.md`.
 
 ## Still included from 217
 ## (older) What's new in 217
-- **MATH FRENZY:** the "🧠 level · type the number" label is removed; the question is always on one single row (it only uses 2 rows, at most 3, when one row would be too small to read). Details: `CHANGES_UPDATE_218.md`.
+- **MATH FRENZY:** the "🧠 level · type the number" label is removed; the question is always on one single row (it only uses 2 rows, at most 3, when one row would be too small to read). Details: `CHANGES_UPDATE_219.md`.
 
 ## Still included from 216
 ## (older) What's new in 216
-- **FINDLE:** the dashed letter-length lines (under the letter grid) are moved up toward the puzzle box by 50% of the empty space between them. Details: `CHANGES_UPDATE_218.md`.
+- **FINDLE:** the dashed letter-length lines (under the letter grid) are moved up toward the puzzle box by 50% of the empty space between them. Details: `CHANGES_UPDATE_219.md`.
 
 ## Still included from 215
 ## (older) What's new in 215
@@ -166,3 +170,8 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 - Everything from 175 is kept: rebuilt Customize section for Hangman and the 66 arcade games, real Odd One Out difficulty, and the browser-tested host buttons / Team Arena host panel / result windows.
 
 Details: `CHANGES_UPDATE_179.md` and `CHANGES_UPDATE_178.md` (in `app/` after the first start).
+
+## What changed in 220
+- AUTOPILOT: one game session now lasts **10 minutes** by default (was 15). The host can still change it in the AUTOPILOT panel.
+- HANGMAN: the answer tiles are twice as big and sit higher; a single word is always one row, a long answer of 2-3 words uses two rows. Details: `CHANGES_UPDATE_220.md` inside the app.
+- HANGMAN: the "Shortest / Longest answer (letters)" fields are removed; fixed rule instead: at least 5 letters, single word up to 20, 2-3 word answers may be longer and 1,280 new answers (9 new categories plus additions to existing ones) are added.
