@@ -7,6 +7,9 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 526 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
+## FIX (EMOJI DECODER)
+- Flag puzzles no longer show letters (e.g. "MY") on devices without a flag emoji font: flags are drawn as pictures. Details: `CHANGES_FIX_EMOJI_FLAGS.md`.
+
 ## What's new in 219
 - **TRIVIA RUSH:** the upgrades from the 209 folder are merged in: 15 trivia categories, 655 new questions in easy / medium / hard tiers, a new "Trivia category" setting (Mixed / All categories / one category) and the Difficulty setting now picks the tier. Nothing else from 209 was taken. Details: `CHANGES_UPDATE_219.md`, `CHANGES_UPDATE_209_TRIVIA_RUSH.md`.
 
