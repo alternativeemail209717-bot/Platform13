@@ -5,7 +5,7 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 524 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 526 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
 ## What's new in 219
 - **TRIVIA RUSH:** the upgrades from the 209 folder are merged in: 15 trivia categories, 655 new questions in easy / medium / hard tiers, a new "Trivia category" setting (Mixed / All categories / one category) and the Difficulty setting now picks the tier. Nothing else from 209 was taken. Details: `CHANGES_UPDATE_219.md`, `CHANGES_UPDATE_209_TRIVIA_RUSH.md`.
@@ -175,3 +175,4 @@ Details: `CHANGES_UPDATE_179.md` and `CHANGES_UPDATE_178.md` (in `app/` after th
 - AUTOPILOT: one game session now lasts **10 minutes** by default (was 15). The host can still change it in the AUTOPILOT panel.
 - HANGMAN: the answer tiles are twice as big and sit higher; a single word is always one row, a long answer of 2-3 words uses two rows. Details: `CHANGES_UPDATE_220.md` inside the app.
 - HANGMAN: the "Shortest / Longest answer (letters)" fields are removed; fixed rule instead: at least 5 letters, single word up to 20, 2-3 word answers may be longer and 1,280 new answers (9 new categories plus additions to existing ones) are added.
+- EMOJI DECODER: about 735 new puzzles (1,100+ in total) in 12 new categories (actors, singers, songs, TV, books, games, geography, science, brands, Malaysia, cartoons, history) and a fair category rotation (no category favoured, none twice in a row).
