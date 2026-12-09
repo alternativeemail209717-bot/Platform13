@@ -1,11 +1,16 @@
-# CRAFT platform (compact deploy build of UPDATE_225)
+# CRAFT platform (compact deploy build of UPDATE_226)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 98 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 535 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 226
+- **GEO DETECTIVE** = Country Detective + Mystery City in one game (every round a mystery country or city; Settings > Mystery type).
+- **WORD CLASH** = Word Bomb + Alphabet Category in one game (every round letters-inside or letter + category; Settings > Round type).
+- Old links (/countrydetective/, /mysterycity/, /wordbomb/, /alphabetcategory/) forward to the new games; saved Autopilot setups carry over. 98 games now. See CHANGES_UPDATE_226.md.
 
 ## What's new in 225
 - **TRIVIA RUSH:** only each viewer's FIRST answer counts (changing or spamming answers is ignored); the first viewer with the right answer gets 5 points, every other right answer in the same round gets 1 point; the round runs until the timer ends. See CHANGES_UPDATE_225.md.
