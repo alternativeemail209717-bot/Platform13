@@ -1,11 +1,28 @@
-# CRAFT platform (compact deploy build of UPDATE_220)
+# CRAFT platform (compact deploy build of UPDATE_225)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 100 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 526 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 535 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 225
+- **TRIVIA RUSH:** only each viewer's FIRST answer counts (changing or spamming answers is ignored); the first viewer with the right answer gets 5 points, every other right answer in the same round gets 1 point; the round runs until the timer ends. See CHANGES_UPDATE_225.md.
+
+## What's new in 224
+- **ODD ONE OUT:** 336 more questions (1,098 in total), every category you can think of: cities, countries, Malaysia / Indonesia, science, animals, cartoons and films, festivals, language, sports, Malay words, numbers, everyday objects. Details: `CHANGES_UPDATE_224.md`.
+
+## Still included from 223
+## (older) What's new in 223
+- **ODD ONE OUT:** 256 more questions (762 in total). Details: `CHANGES_UPDATE_223.md`.
+
+## What's new in 222
+- **Israel flag removed** from Flagle, Flag Rush, Team Arena Flagle Showdown, Shapedle and Emoji Decoder. Details: `CHANGES_UPDATE_223.md`.
+
+## What's new in 221
+- **WORD SEARCH:** has its own categories and hidden words now (58 categories, ~690 words); it is no longer limited to the Word Shuffle categories.
+- **ODD ONE OUT:** the choices are 4 random, unordered letters each round (e.g. R N J D) instead of A B C D, and the bank grows from 283 to **506 questions**. Details: `CHANGES_UPDATE_223.md`.
 
 ## FIX (EMOJI DECODER)
 - Flag puzzles no longer show letters (e.g. "MY") on devices without a flag emoji font: flags are drawn as pictures. Details: `CHANGES_FIX_EMOJI_FLAGS.md`.
@@ -176,6 +193,6 @@ Details: `CHANGES_UPDATE_179.md` and `CHANGES_UPDATE_178.md` (in `app/` after th
 
 ## What changed in 220
 - AUTOPILOT: one game session now lasts **10 minutes** by default (was 15). The host can still change it in the AUTOPILOT panel.
-- HANGMAN: the answer tiles are twice as big and sit higher; a single word is always one row, a long answer of 2-3 words uses two rows. Details: `CHANGES_UPDATE_220.md` inside the app.
+- HANGMAN: the answer tiles are twice as big and sit higher; a single word is always one row, a long answer of 2-3 words uses two rows. Details: `CHANGES_UPDATE_223.md` inside the app.
 - HANGMAN: the "Shortest / Longest answer (letters)" fields are removed; fixed rule instead: at least 5 letters, single word up to 20, 2-3 word answers may be longer and 1,280 new answers (9 new categories plus additions to existing ones) are added.
 - EMOJI DECODER: about 735 new puzzles (1,100+ in total) in 12 new categories (actors, singers, songs, TV, books, games, geography, science, brands, Malaysia, cartoons, history) and a fair category rotation (no category favoured, none twice in a row).
