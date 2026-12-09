@@ -1,11 +1,17 @@
-# CRAFT platform (compact deploy build of UPDATE_226)
+# CRAFT platform (compact deploy build of UPDATE_227)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 98 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 83 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 535 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 66 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 538 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 227
+- **SCIENCE RUSH** = Science Rush + Element Rush in one game (every round a science question or a periodic-table question; Settings > Round type).
+- **MATH FRENZY** = Math Frenzy + Pattern Master + Convert It + Time Warp + Percent Power + Fraction Fun + Prime Time + Order It + Make Change in one game (new entries in Settings > Question types).
+- **WORD WORKOUT** (new) = Spell Check + Typo Hunter + Missing Piece + Right Word + Opposites + Synonym Rush + Mirror Words in one game (Settings > Challenge).
+- Old links (/elementrush/, /patternmaster/, /spellcheck/ ... 16 in all) forward to the merged games; saved Autopilot setups carry over. 83 games now. See CHANGES_UPDATE_227.md.
 
 ## What's new in 226
 - **GEO DETECTIVE** = Country Detective + Mystery City in one game (every round a mystery country or city; Settings > Mystery type).
