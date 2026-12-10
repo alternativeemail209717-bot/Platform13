@@ -1,0 +1,6 @@
+# UPDATE 233 (includes UPDATE 232 and earlier)
+
+## SURVEY SAYS: 133 more questions (656 -> 789)
+- New banks `server/arcade/games/survey-extra-8.js` and `survey-extra-9.js`, loaded by `survey-extra.js` (same format and clean-up as before: duplicates skipped, up to 8 board answers, several accepted spellings per answer).
+- New topics: Malaysian snacks, brands, banks, telcos, supermarkets, convenience and department stores, e-wallets, kopitiam, kenduri, kampung, balik kampung and night markets; what goes with roti canai, satay and rice; family (parents, grandmothers, babies, toddlers); board and card games, dice, toy stores, playgrounds, circus and magic; foods and things made from eggs, potatoes, cheese, flour, corn, milk, fruit, chocolate, wood, metal, rubber, paper, glass and cotton; things that are expensive, free or hard to find; lifts, buses, driving annoyances and ways to pay; hobbies, libraries, books, detectives and crime scenes; space and spaceships; mountains, rivers, lakes and islands; animals of the desert, jungle and Malaysia, what bees, spiders, birds, fish, camels, dogs and cats do; vets, pet shops and adopting a pet; plants, gardens and rainforests.
+- Questions are dealt from one shuffled deck, so none repeats until all 789 have been asked. Nothing else changed.
