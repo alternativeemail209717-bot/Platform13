@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_229)
+# CRAFT platform (compact deploy build of UPDATE_245)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 83 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -6,6 +6,18 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 245
+- **FINISH THE SAYING:** 301 more sayings (653 in all). **GEO DETECTIVE:** 782 famous mystery cities (was 322); all 195 countries are mystery countries. See CHANGES_UPDATE_245.md.
+
+## What's new in 244
+- **FINISH THE SAYING:** 309 more sayings (364 in all). **GEO DETECTIVE:** 195 mystery countries (was 76) and 322 famous mystery cities (was 157). See CHANGES_UPDATE_244.md.
+
+## What's new in 243
+- **HIDDEN INSIDE:** like HIDDEN WORD of platform 12 - a category word is hidden inside a jumble of random letters, and the whole row of letters always stays on ONE line however long it is (new setting: extra letters around the word). See CHANGES_UPDATE_243.md.
+
+## What's new in 242
+- **NAME IT:** the viewer names under each found answer are a little larger; default round time is now 30 seconds. See CHANGES_UPDATE_242.md.
 
 ## What's new in 241
 - **SIMON CHAT:** default round time is now 40 seconds. **CIPHER CRACK:** the A-Z keyboard sits directly under the round timer. See CHANGES_UPDATE_241.md.
