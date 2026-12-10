@@ -1,11 +1,15 @@
-# CRAFT platform (compact deploy build of UPDATE_228)
+# CRAFT platform (compact deploy build of UPDATE_229)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 83 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 540 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 229
+- **SURVEY SAYS:** 290 new survey questions (321 in all), dealt without repeats, with a more forgiving answer matcher.
+- **NAME IT:** the round recap shows the words every viewer found next to their name; thousands of valid answers and alternative names added, tolerant matching (plurals, short names, typos). See CHANGES_UPDATE_229.md.
 
 ## What's new in 228
 - **MATH FRENZY:** picture questions (shapes, angles, 3-D boxes, charts, Venn diagrams, magic squares, number pyramids, clocks, balance scales, counting puzzles ...), many more question types, and **no difficulty levels by default**: every round draws a random level and every question family has the same chance. See CHANGES_UPDATE_228.md.
