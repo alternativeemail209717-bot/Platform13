@@ -1,13 +1,35 @@
-# CRAFT platform (compact deploy build of UPDATE_271)
+# CRAFT platform (compact deploy build of UPDATE_277)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 81 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 583 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 593 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 271
+## What's new in 288
+- **COUNTDOWN NUMBERS:** clear instructions, a worked solution at round end (instead of repeating the target), clearer chat feedback and real Easy / Medium / Hard levels. See CHANGES_UPDATE_288.md.
+
+## Earlier: What's new in 287
+## Earlier: What's new in 277
+- **LETTER MATH:** three new buttons on the top toolbar - 📏 word length (short / medium / long), 🧮 question type and 🎲 difficulty (easy / medium / hard) - so the host never needs Settings. Everything is Mixed by default (every round mixes word lengths, difficulty levels and question types). See CHANGES_UPDATE_277.md.
+
+## Earlier: What's new in 276
+- **LETTER MATH:** eight question types mixed together (add up a word, which word has this total, highest / lowest word, difference, two words added, missing letter, vowels / consonants only, single letters) and ~500 new English words in six new Letter Math lists. See CHANGES_UPDATE_276.md.
+
+## Earlier: what's new in 275
+- **SOLVE FOR X:** loose answer matching - only the number is checked, any unit (or none) is accepted. See CHANGES_UPDATE_275.md.
+
+## Earlier: what's new in 274
+- **SOLVE FOR X:** Mixed difficulty (a random easy / medium / hard question every round) and mixed question style (equations + English word problems) are now the defaults, and a new difficulty button on the top toolbar (🎲 Mixed / 🟢 Easy / 🟡 Medium / 🔴 Hard) lets the host change the level without opening Settings. See CHANGES_UPDATE_274.md.
+
+## Earlier: what's new in 273
+- **COMMON LINK:** a new difficulty button on the top toolbar (🎲 Mixed / 🟢 Easy / 🟡 Medium / 🔴 Hard) - no need to open Settings. See CHANGES_UPDATE_273.md.
+
+## Earlier: what's new in 272
+- **COMMON LINK:** new Difficulty setting - Mixed (default, a random easy / medium / hard puzzle every round), Easy, Medium or Hard; the default round time is now 25 seconds. See CHANGES_UPDATE_272.md.
+
+## Earlier: what's new in 271
 - **SIMON CHAT:** answers can be typed in almost any format (with or without spaces / commas / dashes, letters, colour names incl. Malay, emojis, numbers as digits or words); the spare top-toolbar button now chooses the number of flashes per round (📈 grows, or 4-20). See CHANGES_UPDATE_271.md.
 
 ## Earlier: what's new in 270
