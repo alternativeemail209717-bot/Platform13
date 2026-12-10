@@ -1,13 +1,32 @@
-# CRAFT platform (compact deploy build of UPDATE_265)
+# CRAFT platform (compact deploy build of UPDATE_271)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 81 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 569 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 583 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 265
+## What's new in 271
+- **SIMON CHAT:** answers can be typed in almost any format (with or without spaces / commas / dashes, letters, colour names incl. Malay, emojis, numbers as digits or words); the spare top-toolbar button now chooses the number of flashes per round (📈 grows, or 4-20). See CHANGES_UPDATE_271.md.
+
+## Earlier: what's new in 270
+- **NEIGHBOR RUSH:** the viewer names in the end-of-round result window are slightly larger. See CHANGES_UPDATE_270.md.
+
+## Earlier: what's new in 269
+- **NEIGHBOR RUSH:** the result window at the end of each round is now a celebratory floating window listing every viewer's name with the neighbours they named; it stays 10 seconds by default. See CHANGES_UPDATE_269.md.
+
+## Earlier: what's new in 268
+- **NEIGHBOR RUSH:** every correct neighbour now scores exactly 1 point (was 2, plus a 5-point round-winner bonus). See CHANGES_UPDATE_268.md.
+
+## Earlier: what's new in 267
+- **WHERE IN THE WORLD:** all clues now appear before the countdown reaches 15 seconds left, and the city name always stays on a single row (long names shrink to fit).
+- **NEIGHBOR RUSH:** about 230 questions instead of 112 - countries with 1-2 neighbours plus new maps of US, Canadian, Australian, German and Malaysian states (new setting "Map"). See CHANGES_UPDATE_267.md.
+
+## Earlier: what's new in 266
+- **WHERE IN THE WORLD:** about 840 famous cities instead of 157 (193 countries instead of 68), dealt from a shuffled deck so none repeats early; city names that exist in several countries (London, Cambridge, Toledo ...) accept every country, and a few territories also accept their parent country. See CHANGES_UPDATE_266.md.
+
+## Earlier: what's new in 265
 - **FINISH THE SAYING:** 1,854 more sayings (3,249 in total), used by this game only. See CHANGES_UPDATE_265.md.
 
 ## Earlier: what's new in 264

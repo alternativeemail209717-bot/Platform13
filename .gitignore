@@ -1,0 +1,12 @@
+node_modules/
+.env
+data/*.json
+# your shipped setup file(s) (any name containing "autopilot") are kept in the repository ...
+!data/autopilot*.json
+# ... but never the live files the running server writes
+data/autopilot.json
+data/autopilot.json.*
+!data/.gitkeep
+.DS_Store
+data/viewer-avatars/
+app/
