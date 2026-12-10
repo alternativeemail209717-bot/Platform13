@@ -1,11 +1,20 @@
-# CRAFT platform (compact deploy build of UPDATE_255)
+# CRAFT platform (compact deploy build of UPDATE_258)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 80 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 82 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 569 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 258
+- **FLAG ZOOM** and **SOLVE FOR X** brought over from Platform 12 (82 games now). Flag Zoom: a zoomed-in piece of a flag that zooms out step by step - the earlier the right country, the more points. Solve for X: an equation with x, easy / medium / hard / mixed, whole-number answers. See CHANGES_UPDATE_258.md.
+
+## What's new in 257
+- **COMMON LINK:** 390 more English puzzles (453 in all), dealt from a shuffled deck so none repeats until all have been used. See CHANGES_UPDATE_257.md.
+
+## What's new in 256
+- **WORD CLASH:** more rounds - 260 letter combinations (was 40) and 47 extra categories for the letter + category rounds, plus more starting letters. See CHANGES_UPDATE_256.md.
 
 ## What's new in 255
 - **Games removed:** ODD EMOJI, DATE JUMP, NUMBER WORDS and DAY FINDER (80 games now). See CHANGES_UPDATE_255.md.
