@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_258)
+# CRAFT platform (compact deploy build of UPDATE_259)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 82 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -6,6 +6,10 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 569 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 259
+- **FLAG ZOOM:** 291 flags instead of 197 - 40 territories and special flags, the 4 UK nations and the 50 US states (new setting "Which flags"; default is countries + territories + UK nations = 241 flags), dealt from a shuffled deck so none repeats early, and many more English spellings accepted (Czech, Holland, Ivory Coast, Burma, Swaziland, UAE, Macao ...).
+- **SOLVE FOR X:** 42 equation shapes (fractions, brackets on both sides, x on both sides, squares, roots, percentages, consecutive numbers ...) and 41 kinds of **English word problems** (ages, shopping, taxi fares, perimeters, averages, number puzzles, cost comparisons ...) - thousands of different questions; new setting "Question style" (equations + word problems / equations only / word problems only); answers like `7`, `x = 7`, `$7`, `7 years` all count. 120,000 generated questions were checked. See CHANGES_UPDATE_259.md.
 
 ## What's new in 258
 - **FLAG ZOOM** and **SOLVE FOR X** brought over from Platform 12 (82 games now). Flag Zoom: a zoomed-in piece of a flag that zooms out step by step - the earlier the right country, the more points. Solve for X: an equation with x, easy / medium / hard / mixed, whole-number answers. See CHANGES_UPDATE_258.md.
