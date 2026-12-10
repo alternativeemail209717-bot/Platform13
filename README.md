@@ -8,7 +8,8 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
 ## What's new in 229
-- **SURVEY SAYS:** 182 more survey questions in update 230 (503 in all; 290 were added in 229), dealt without repeats, with a more forgiving answer matcher.
+- **SURVEY SAYS:** 153 more survey questions in update 231 (656 in all; 182 were added in 230, 290 in 229), dealt without repeats, with a more forgiving answer matcher.
+- **MATH FRENZY:** only each viewer's first answer counts; first right answer 5 points, every other right answer 1 point (update 232).
 - **NAME IT:** the round recap shows the words every viewer found next to their name; thousands of valid answers and alternative names added, tolerant matching (plurals, short names, typos). See CHANGES_UPDATE_229.md.
 
 ## What's new in 228
