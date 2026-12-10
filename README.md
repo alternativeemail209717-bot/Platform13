@@ -7,6 +7,9 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
+## What's new in 237
+- **CIPHER CRACK:** bigger, easier-to-read round instruction; an A-Z keyboard in two even rows of 13 keys (coded letters light up, answer turns green); 8 cipher types instead of 2 (Caesar forward / backward, ROT13, alphabet flip, letter numbers, number vowels, zig-zag, backwards + shifted) and no repeated words. See CHANGES_UPDATE_237.md.
+
 ## What's new in 229
 - **SURVEY SAYS:** 133 more survey questions in update 233 (789 in all; 153 were added in 231, 182 in 230, 290 in 229), dealt without repeats, with a more forgiving answer matcher.
 - **MATH FRENZY:** only each viewer's first answer counts; first right answer 5 points, every other right answer 1 point (update 232).
