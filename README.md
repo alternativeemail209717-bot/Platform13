@@ -1,13 +1,80 @@
-# CRAFT platform (compact deploy build of UPDATE_277)
+# CRAFT platform (compact deploy build of UPDATE_310)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 81 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 593 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 630 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 288
+## What's new in 310
+- **LONGEST WORD:** a different rule every round (starts with / ends with / must contain a letter, banned letter, no repeated letters, most words, Scrabble score, golden letter, claim it, climb, blitz, letter swap ...), a round-rules button on the toolbar, and hints that reveal a word letter by letter. Nothing else from 276 was brought over. See CHANGES_UPDATE_310.md.
+
+## Earlier: What's new in 309
+- **SUJIKEN, FUTOSHIKI, HITORI:** the three logic-grid games from update 278 (5 levels, sizes, no time limit by default, two-step logic hints) are now in the latest platform. Nothing else from 278 was brought over. See CHANGES_UPDATE_309.md.
+
+## Earlier: What's new in 308
+- **COUNTRY FACTS:** 193 countries (was 51) and 9 kinds of round instead of 3 - currency, main language, driving side, capital city, continent, capital -> country, currency -> country, and two A / B / C / D rounds - with Easy / Medium / Hard (Mixed by default), a Round type setting, a Continent filter and a shuffled deck. See CHANGES_UPDATE_308.md.
+
+## Earlier: What's new in 307
+- **HIDDEN INSIDE:** 6 kinds of round instead of 1 - word in a row of letters, hidden INSIDE a real word, hidden ACROSS two words, A / B / C / D choice, two words glued together (first / last), hidden number - with about 134 categories (10,300 words incl. Malaysian food, states and cities) and Easy / Medium / Hard (Mixed by default). See CHANGES_UPDATE_307.md.
+
+## Earlier: What's new in 306
+- **LANDMARK QUEST:** 606 landmarks instead of 51 (monuments, palaces, temples, bridges, castles and natural wonders from every continent, many from Southeast Asia), three real levels - Easy 146 / Medium 248 / Hard 212 - with Mixed as the default, a shuffled deck so none repeats early, and shared landmarks (Niagara, Iguazu, Victoria Falls, Everest ...) accepting either country. See CHANGES_UPDATE_306.md.
+
+## Earlier: What's new in 305
+- **ACRONYM DECODER:** 14 kinds of round instead of 1 - what does it stand for, full name -> acronym, choose A / B / C, which acronym, missing word, what does this letter stand for, fix the wrong word, YES / NO, clue -> acronym, unscramble, odd one out, what kind of acronym, say it or spell it, count the words - with about 260 acronyms (was 40) in 11 topics (tech, science, health, business, games, school, Malaysia & Indonesia ...) and Easy / Medium / Hard (Mixed by default). See CHANGES_UPDATE_305.md.
+
+## Earlier: What's new in 304
+- **VERB FORMS:** 16 kinds of round instead of 2 - past simple, past participle, missing form, sentence gaps, back to the base form, choose A / B / C, odd one out, fix the mistake, same pattern, both forms in one answer, YES / NO, regular or irregular, unscramble, count the letters, which kind of form - with about 195 irregular verbs (was 55) in Easy / Medium / Hard (Mixed by default). See CHANGES_UPDATE_304.md.
+
+## Earlier: What's new in 303
+- **EMOJI EQUATIONS:** 10 kinds of round instead of 1 - add-up lines, emoji rows, pairs, mixed signs (+ − × ÷), build-it-up ladders, balance scales, given values, one mystery emoji, prices, counting - with 5 emoji themes, up to 4 mystery emojis and Mixed difficulty by default. Every puzzle is verified to have one answer. See CHANGES_UPDATE_303.md.
+
+## Earlier: What's new in 302
+- **ROMAN RUSH:** 8 more kinds of round (23 in all) - pair values (IV, IX, XL ...), which one is written correctly, split a numeral into parts, odd or even, months, halfway between two numerals, rounding, word problems.
+- **BASE CAMP:** 24 kinds of round instead of 4 - binary <-> hex, octal, binary / hex sums, what comes next, which is bigger, count the 1s, powers of two, bits and bytes, ASCII, AND / OR / XOR / shifts, missing / illegal digit, place values, hex colours, file permissions, two's complement - Mixed difficulty by default. See CHANGES_UPDATE_302.md.
+
+## Earlier: What's new in 301
+- **ROMAN RUSH:** 15 kinds of round instead of 2 - Roman sums (add / subtract / multiply), which is bigger, what comes next, sequences, letter values, fix the wrong numeral, years / clocks / chapters, count the letters, missing numeral, double / half / triple - in Easy / Medium / Hard (Mixed by default). See CHANGES_UPDATE_301.md.
+
+## Earlier: What's new in 300
+- **OPERATOR PUZZLE:** empty answer boxes under the equation - ◯ for each sign to find, ▢ for a missing number, a | divider between left and right side in "make both sides equal" puzzles. Can be switched off in Settings ("Show the answer boxes"). See CHANGES_UPDATE_300.md.
+
+## Earlier: What's new in 299
+- **OPERATOR PUZZLE:** four puzzle styles (find the signs / with brackets / find the missing number / make both sides equal), up to 6 numbers, clean whole-number equations, no quick repeats, signs can be typed as symbols, words or emojis. See CHANGES_UPDATE_299.md.
+
+## Earlier: What's new in 298
+- **NUMBER DETECTIVE:** many more puzzles - about 45 kinds of clue (was 9), a new secret-CODE style (3-4 digit PIN), a new Expert range (up to 9,999) and a Mixed range, clues shown from general to telling, no quick repeats, every puzzle verified to have exactly one answer. See CHANGES_UPDATE_298.md.
+
+## Earlier: What's new in 297
+- **SIMON CHAT:** the How to play and Rules text is slightly bigger (15 px) and neatly laid out - emoji in its own column, text lined up when an instruction wraps to two or more rows, thin separators. Other games unchanged. See CHANGES_UPDATE_297.md.
+
+## Earlier: What's new in 296
+- **SIMON CHAT:** answers are read even more loosely - capitals or small letters, spaces, slashes, dashes and other separators never matter (`R/G/B/Y`, `red / green / blue`, `rgby`), extra words and @mentions around the answer are ignored, stretched names (reeed, yellllow) work, more counting forms (3️⃣, dua belas) and more YES / NO forms (no it was not, tak sama, ✅ ❌). See CHANGES_UPDATE_296.md.
+
+## Earlier: What's new in 295
+- **WORD WORKOUT:** a 🎲 Difficulty button on the top toolbar (Mixed / 🟢 Easy / 🟡 Medium / 🔴 Hard) so the host never needs Settings; real levels in all six challenges and thousands more questions (spelling 380, Right Word 275, Opposites 369, Synonyms 268, plus many new Missing Piece sets and number patterns). See CHANGES_UPDATE_295.md.
+
+## Earlier: What's new in 294
+- **WORD WORKOUT:** "read this backwards" removed. In the A / B / C / D questions only a viewer's first answer counts; the first correct viewer gets 5 points, every other correct viewer 1 point. See CHANGES_UPDATE_294.md.
+
+## Earlier: What's new in 293
+- **WORD WORKOUT:** question text now fits itself - one row for a word or short text, two rows for longer text, three or more only when really needed - at a comfortable size and never spilling out of its box. See CHANGES_UPDATE_293.md.
+
+## Earlier: What's new in 292
+- **COUNTDOWN NUMBERS:** many more different puzzles - a second style that joins two sub-calculations, e.g. (100 + 7 + 50) × (10 ÷ 2), mixed with the old style at every level. See CHANGES_UPDATE_292.md.
+
+## Earlier: What's new in 291
+- **COUNTDOWN NUMBERS:** a 🎲 Difficulty button on the top toolbar (Mixed / 🟢 Easy / 🟡 Medium / 🔴 Hard) so the host never needs Settings; applies from the next round. See CHANGES_UPDATE_291.md.
+
+## Earlier: What's new in 290
+- **COUNTDOWN NUMBERS:** instructions in point form, a legend for the answer boxes, and every round now uses a mixed difficulty by default. See CHANGES_UPDATE_290.md.
+
+## Earlier: What's new in 289
+- **COUNTDOWN NUMBERS:** empty answer boxes under the target (number / operation / bracket slots) so the audience knows roughly what the answer is made of; can be switched off in Settings. See CHANGES_UPDATE_289.md.
+
+## Earlier: What's new in 288
 - **COUNTDOWN NUMBERS:** clear instructions, a worked solution at round end (instead of repeating the target), clearer chat feedback and real Easy / Medium / Hard levels. See CHANGES_UPDATE_288.md.
 
 ## Earlier: What's new in 287
