@@ -1,15 +1,33 @@
-# CRAFT platform (compact deploy build of UPDATE_259)
+# CRAFT platform (compact deploy build of UPDATE_265)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 82 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 81 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 569 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
+## What's new in 265
+- **FINISH THE SAYING:** 1,854 more sayings (3,249 in total), used by this game only. See CHANGES_UPDATE_265.md.
+
+## Earlier: what's new in 264
+- **ROBOT PATH and COUNT IT:** new Mixed difficulty (default, a random level every round); only each viewer's first answer counts; the first right answer scores 1 point and ends the round at once. See CHANGES_UPDATE_264.md.
+
+## What's new in 263
+- **ROBOT PATH:** 9 round types (end square, column, row, bumps, real steps, ⭐ collected, distance, squares visited, 🌀 portals). **COUNT IT:** 13 question types (together, NOT, difference, most / rarest, border, half, row, column, diagonal, middle block ...). New settings pick the type or a mix. See CHANGES_UPDATE_263.md.
+
+## What's new in 262
+- **ROBOT PATH:** 8x8 / 10x10 / 12x12 grid with walls, 8-16 moves with repeats (➡️×3), blocked steps. **COUNT IT:** 9x9 / 11x11 / 13x13 grid with 3-7 kinds, look-alikes, 'together' and 'NOT' questions. See CHANGES_UPDATE_262.md.
+
+## What's new in 261
+- **Game removed:** TRANSLATE IT (81 games now). See CHANGES_UPDATE_261.md.
+
+## What's new in 260
+- **ESTIMATE IT:** one empty box per digit of the answer; only each viewer's FIRST answer counts; first right answer 5 points, every other right answer 1 point (editable in Settings); 210 new number / general-knowledge questions and 128 more year questions (English). See CHANGES_UPDATE_260.md.
+
 ## What's new in 259
 - **FLAG ZOOM:** 291 flags instead of 197 - 40 territories and special flags, the 4 UK nations and the 50 US states (new setting "Which flags"; default is countries + territories + UK nations = 241 flags), dealt from a shuffled deck so none repeats early, and many more English spellings accepted (Czech, Holland, Ivory Coast, Burma, Swaziland, UAE, Macao ...).
-- **SOLVE FOR X:** 42 equation shapes (fractions, brackets on both sides, x on both sides, squares, roots, percentages, consecutive numbers ...) and 41 kinds of **English word problems** (ages, shopping, taxi fares, perimeters, averages, number puzzles, cost comparisons ...) - thousands of different questions; new setting "Question style" (equations + word problems / equations only / word problems only); answers like `7`, `x = 7`, `$7`, `7 years` all count. 120,000 generated questions were checked. See CHANGES_UPDATE_259.md.
+- **SOLVE FOR X:** 42 equation shapes (fractions, brackets on both sides, x on both sides, squares, roots, percentages, consecutive numbers ...) and 41 kinds of **English word problems** (ages, shopping, taxi fares, perimeters, averages, number puzzles, cost comparisons ...) - thousands of different questions; new setting "Question style" (equations + word problems / equations only / word problems only); answers like `7`, `x = 7`, `$7`, `7 years` all count. 120,000 generated questions were checked. See CHANGES_UPDATE_260.md.
 
 ## What's new in 258
 - **FLAG ZOOM** and **SOLVE FOR X** brought over from Platform 12 (82 games now). Flag Zoom: a zoomed-in piece of a flag that zooms out step by step - the earlier the right country, the more points. Solve for X: an equation with x, easy / medium / hard / mixed, whole-number answers. See CHANGES_UPDATE_258.md.
