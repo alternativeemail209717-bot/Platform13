@@ -7,6 +7,18 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
+## What's new in 241
+- **SIMON CHAT:** default round time is now 40 seconds. **CIPHER CRACK:** the A-Z keyboard sits directly under the round timer. See CHANGES_UPDATE_241.md.
+
+## What's new in 240
+- **CIPHER CRACK:** 7 more cipher types (15 in all): Morse code, NATO alphabet, neighbour swap, Pig Latin, growing shift, vowel rotation, reverse numbers. See CHANGES_UPDATE_240.md.
+
+## What's new in 239
+- **SIMON CHAT:** 20 more question types (37 in all): first 2 / last 2, backwards parts, every 3rd flash, halves, each colour once, counting colours and flashes, middle / twice / twice-in-a-row / after-the-first / before-the-last / first-to-repeat colour, and YES / NO questions. See CHANGES_UPDATE_239.md.
+
+## What's new in 238
+- **SIMON CHAT:** the outline of each coloured box lights up in its own colour while it flashes; new host setting "Flashes per round" (4 to 20 flashes every round, or the old growing pattern). See CHANGES_UPDATE_238.md.
+
 ## What's new in 237
 - **CIPHER CRACK:** bigger, easier-to-read round instruction; an A-Z keyboard in two even rows of 13 keys (coded letters light up, answer turns green); 8 cipher types instead of 2 (Caesar forward / backward, ROT13, alphabet flip, letter numbers, number vowels, zig-zag, backwards + shifted) and no repeated words. See CHANGES_UPDATE_237.md.
 
