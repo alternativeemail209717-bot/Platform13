@@ -1,11 +1,41 @@
-# CRAFT platform (compact deploy build of UPDATE_245)
+# CRAFT platform (compact deploy build of UPDATE_255)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 83 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 80 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 569 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+
+## What's new in 255
+- **Games removed:** ODD EMOJI, DATE JUMP, NUMBER WORDS and DAY FINDER (80 games now). See CHANGES_UPDATE_255.md.
+
+## What's new in 254
+- **RIDDLE NIGHT:** 403 more English riddles (906 in all; 413 fair, 344 tricky, 149 hard): everyday objects, animals, food, geography and landmarks, maths and letter puzzles, joke riddles, sports, tech, history, science, and lots about Malaysia and Southeast Asia including Kelantan. See CHANGES_UPDATE_254.md.
+
+## What's new in 253
+- **RIDDLE NIGHT:** every round now shows one empty box per letter of the answer (also for long and multi-word answers), and Difficulty has a new **Mixed / random** level that is the default (each round draws easy, medium or hard at random). See CHANGES_UPDATE_253.md.
+
+## What's new in 252
+- **RIDDLE NIGHT:** 306 more English riddles (503 in all; 228 fair, 191 tricky, 84 hard), including classic riddles, wordplay, geography, science, sports, tech and Southeast Asia. See CHANGES_UPDATE_252.md.
+
+## What's new in 251
+- **REVERSE TYPER:** the word bank grows again, from 1,528 to **2,518 long English words** (7-14 letters) and from 714 to **1,977 shorter words** for the two-word rounds. See CHANGES_UPDATE_251.md.
+
+## What's new in 250
+- **REVERSE TYPER:** the word bank grows from 520 to **1,528 long English words** (7-14 letters) and from 167 to **714 shorter words** for the two-word rounds. See CHANGES_UPDATE_250.md.
+
+## What's new in 249
+- **REVERSE TYPER (new game, a copy of SPEED TYPER):** one or two long words appear and viewers type them BACKWARDS (ADORABLE = ELBARODA). Only each viewer's first answer counts; first right answer 5 points, every other right answer 1 point. 520 long words + 167 shorter words for the two-word rounds, 30 seconds per round by default. 84 games now. See CHANGES_UPDATE_249.md.
+
+## What's new in 248
+- **SPEED TYPER:** only each viewer's first answer counts; first perfect copy 5 points, every other perfect copy 1 point (editable in Settings); default round time 30 seconds; 500 more English phrases (819 in all). See CHANGES_UPDATE_248.md.
+
+## What's new in 247
+- **FINISH THE SAYING:** only each viewer's first answer counts; first correct answer 5 points, every other correct answer in the round 1 point (editable in Settings). See CHANGES_UPDATE_247.md.
+
+## What's new in 246
+- **FINISH THE SAYING:** 742 more English sayings (1,395 in all, shared with SENTENCE SCRAMBLE, which now only uses 3-16 word sayings). See CHANGES_UPDATE_246.md.
 
 ## What's new in 245
 - **FINISH THE SAYING:** 301 more sayings (653 in all). **GEO DETECTIVE:** 782 famous mystery cities (was 322); all 195 countries are mystery countries. See CHANGES_UPDATE_245.md.
