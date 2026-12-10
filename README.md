@@ -8,7 +8,7 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 3. First start prints `[launcher] unpacked 549 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
 ## What's new in 229
-- **SURVEY SAYS:** 290 new survey questions (321 in all), dealt without repeats, with a more forgiving answer matcher.
+- **SURVEY SAYS:** 182 more survey questions in update 230 (503 in all; 290 were added in 229), dealt without repeats, with a more forgiving answer matcher.
 - **NAME IT:** the round recap shows the words every viewer found next to their name; thousands of valid answers and alternative names added, tolerant matching (plurals, short names, typos). See CHANGES_UPDATE_229.md.
 
 ## What's new in 228
