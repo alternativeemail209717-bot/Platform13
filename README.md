@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_332)
+# CRAFT platform (compact deploy build of UPDATE_334)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,13 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 673 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 332
+## What's new in 334
+- **PEEKABOO (`/peekaboo/`)** now plays exactly like platform 11: the picture and the tile grid are drawn (the 328 version never loaded its screen), tiles open at platform 11's pace, same points, same answer matching, empty letter boxes, and platform 11's category rotation (new Categories settings). Only PEEKABOO changed. See CHANGES_UPDATE_334.md.
+
+## Earlier: What's new in 333
+- **RANK IT:** the default time for each round is now 20 seconds (was 60). Nothing else changed; the host can still set any time in Settings. See CHANGES_UPDATE_333.md.
+
+## Earlier: What's new in 332
 - **SPOT THE DIFFERENCE (`/spotdifference/`)** (from platform 11): only this game was brought over. Two rows of numbered emojis (row A and row B) look the same, but exactly ONE position is different - viewers type its number. The first three viewers with the right number score (editable); two hints (the half, then the row). Easy uses 8 very different emojis per row, Medium 12 and Hard 16 look-alikes; Settings change the row length (4-20) and how alike the emojis are. See CHANGES_UPDATE_332.md.
 
 ## Earlier: What's new in 331
