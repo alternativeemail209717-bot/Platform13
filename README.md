@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_318)
+# CRAFT platform (compact deploy build of UPDATE_320)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,10 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 319
+## What's new in 320
+- **ANSWER CHOICES:** A / B / C / D choices (Magic Square and every other game with choices, incl. Odd One Out) are now laid out symmetrically - equal boxes, same number per row, last row centred, text centred. See CHANGES_UPDATE_320.md.
+
+## Earlier: What's new in 319
 - **PROFILE PICTURES:** the exact circular TikTok profile picture of each viewer now shows next to their name and score on the **Top players** board (bottom of the game screen) and on the **high-score board** (full leaderboard window). Cause fixed: the arcade games read only a few TikTok picture fields (and could pick a `.heic` link that browsers cannot show), so many viewers had only initials. Applies to all arcade games, Hangman, Word Shuffle and the Autopilot stage card. See CHANGES_UPDATE_319.md.
 
 ## Earlier: What's new in 318
