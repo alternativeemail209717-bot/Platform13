@@ -1,13 +1,16 @@
-# CRAFT platform (compact deploy build of UPDATE_321)
+# CRAFT platform (compact deploy build of UPDATE_322)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 86 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 53 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 321
+## What's new in 322
+- **RANK IT and THIS OR THAT** (from platform 11): only these two games were brought over - nothing else from platform 11, and no existing game was changed. RANK IT: rank 3-6 items from the biggest to the smallest (type the letters, e.g. BDAC). THIS OR THAT: two things and a question, type A or B, first answer is final. Both are on HOME, in Autopilot, have the usual Settings and run in Live / Test / Offline mode. See CHANGES_UPDATE_322.md.
+
+## Earlier: What's new in 321
 - **TOWNDLE:** the round's own answer is always recognised - the exact correct place name now wins even when the normal place lookup could not reach it (two places with the same name, everyday-word names, names ending in City / Island). Exact names that failed before: about 100 of 2,522. See CHANGES_UPDATE_321.md.
 
 ## Earlier: What's new in 320
