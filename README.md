@@ -1,13 +1,25 @@
-# CRAFT platform (compact deploy build of UPDATE_315)
+# CRAFT platform (compact deploy build of UPDATE_318)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 636 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 315
+## What's new in 319
+- **PROFILE PICTURES:** the exact circular TikTok profile picture of each viewer now shows next to their name and score on the **Top players** board (bottom of the game screen) and on the **high-score board** (full leaderboard window). Cause fixed: the arcade games read only a few TikTok picture fields (and could pick a `.heic` link that browsers cannot show), so many viewers had only initials. Applies to all arcade games, Hangman, Word Shuffle and the Autopilot stage card. See CHANGES_UPDATE_319.md.
+
+## Earlier: What's new in 318
+- **LANGUAGE BUTTON:** Riddle Night and Word Clash get a language button on the top toolbar (EN / MS / ID) - tap it, pick a language and it applies at once, no need to open Settings. The Wordle-style games that already had a 🌏 languages button are unchanged. See CHANGES_UPDATE_318.md.
+
+## Earlier: What's new in 317
+- **DIFFICULTY BUTTON:** every game with a difficulty setting now has one level button on the top toolbar (after the hint button) - tap it, pick Easy / Medium / Hard (or Mixed / Random where the game has it) and it applies at once, no need to open Settings. 41 arcade games and 21 Wordle-style games get it; games that already had a level button or dropdown (Solve for X, Word Workout, Countdown, Common Link, Letter Math, Sujiken, Futoshiki, Hitori, Sudoku, Memory, Blossom) are unchanged. See CHANGES_UPDATE_317.md.
+
+## Earlier: What's new in 316
+- **SUJIKEN, FUTOSHIKI, HITORI:** the grid sits slightly higher on the screen so the bottom rows are not hidden behind the TikTok chat. One CSS rule; see CHANGES_UPDATE_316.md.
+
+## Earlier: What's new in 315
 - **MAGIC SQUARE:** 16 kinds of round instead of 1 - missing number in 3x3 / 4x4 / 5x5 squares, no total shown, two missing numbers, find the magic total from one line, centre <-> total, sums inside a finished square, "every number changes - new total?", formula for 1..n*n, A / B / C / D, is it magic? YES / NO, spot and fix the wrong number, negative numbers - with Easy / Medium (default) / Hard / Mixed and a Round type setting. The original round is still one of them. Nothing else changed. See CHANGES_UPDATE_315.md.
 
 ## Earlier: What's new in 314
