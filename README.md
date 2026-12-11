@@ -1,13 +1,20 @@
-# CRAFT platform (compact deploy build of UPDATE_310)
+# CRAFT platform (compact deploy build of UPDATE_315)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 630 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 636 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 310
+## What's new in 315
+- **MAGIC SQUARE:** 16 kinds of round instead of 1 - missing number in 3x3 / 4x4 / 5x5 squares, no total shown, two missing numbers, find the magic total from one line, centre <-> total, sums inside a finished square, "every number changes - new total?", formula for 1..n*n, A / B / C / D, is it magic? YES / NO, spot and fix the wrong number, negative numbers - with Easy / Medium (default) / Hard / Mixed and a Round type setting. The original round is still one of them. Nothing else changed. See CHANGES_UPDATE_315.md.
+
+## Earlier: What's new in 314
+- **COLOR MATCH:** 81 colours (was 36) and 16 kinds of round instead of 1 - name the swatch, A / B / C / D, which basic colour, ignore the word, mixing paint, which two colours make X, opposite colours, what colour is a banana / flag / cartoon / Malaysian food, emoji colours, rainbow order, Malay <-> English colour names, finish the colour saying, odd one out, colour facts, unscramble, any colour starting with a letter - with Easy / Medium / Hard (Mixed by default), a Round type setting and shuffled decks. Nothing else changed. See CHANGES_UPDATE_314.md.
+
+## Earlier: What's new in 310
+
 - **LONGEST WORD:** a different rule every round (starts with / ends with / must contain a letter, banned letter, no repeated letters, most words, Scrabble score, golden letter, claim it, climb, blitz, letter swap ...), a round-rules button on the toolbar, and hints that reveal a word letter by letter. Nothing else from 276 was brought over. See CHANGES_UPDATE_310.md.
 
 ## Earlier: What's new in 309
