@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_320)
+# CRAFT platform (compact deploy build of UPDATE_321)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,10 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 320
+## What's new in 321
+- **TOWNDLE:** the round's own answer is always recognised - the exact correct place name now wins even when the normal place lookup could not reach it (two places with the same name, everyday-word names, names ending in City / Island). Exact names that failed before: about 100 of 2,522. See CHANGES_UPDATE_321.md.
+
+## Earlier: What's new in 320
 - **ANSWER CHOICES:** A / B / C / D choices (Magic Square and every other game with choices, incl. Odd One Out) are now laid out symmetrically - equal boxes, same number per row, last row centred, text centred. See CHANGES_UPDATE_320.md.
 
 ## Earlier: What's new in 319
