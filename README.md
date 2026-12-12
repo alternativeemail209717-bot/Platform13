@@ -1,13 +1,41 @@
-# CRAFT platform (compact deploy build of UPDATE_334)
+# CRAFT platform (compact deploy build of UPDATE_343)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 673 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 681 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 334
+## What's new in 343
+- **YEAR GUESS: every round is now 15 seconds** (was 40 s, and Easy/Hard used to stretch or shrink it - now every difficulty gives exactly the time set; the host can still change it in Settings).
+- **YEAR GUESS has 531 more events: 1,318 in total** (was 787), and two new topics: DISASTERS, EXPLORATION & DISCOVERIES and EVERYDAY LIFE, BRANDS & INVENTIONS. More world history, Malaysia & SE Asia, science, sports finals, films / books / music and famous people too. Only this game changed. See CHANGES_UPDATE_343.md.
+
+## Earlier: What's new in 342
+- **YEAR GUESS** has even more events: 787 instead of 532 (about 255 new), and a sixth topic, FAMOUS PEOPLE (births, deaths and famous firsts). The Topic setting offers it. Only this game changed. See CHANGES_UPDATE_342.md.
+
+## Earlier: What's new in 341
+- **HOW FAR?** has plenty more questions: six kinds (city to city, round trip, a trip over three cities, and a city's distance from the Equator, the North Pole or the South Pole), and about 6,000 more towns and cities besides the 157 famous ones. New Settings "Kind of question" and "Cities". Only this game changed. See CHANGES_UPDATE_341.md.
+
+## Earlier: What's new in 340
+- **NORTH TO SOUTH** has plenty more rounds: five kinds (North to South, South to North, West to East, East to West, and closest to the equator), and about 6,000 more towns and cities besides the 157 famous ones. New Settings "Kind of round" and "Cities". Only this game changed. See CHANGES_UPDATE_340.md.
+
+## Earlier: What's new in 339
+- **YEAR GUESS** has plenty more events: 532 instead of 69 (463 new), in five topics - World history & politics, Malaysia & Southeast Asia, Science / inventions & space, Sports, Culture / entertainment & technology. A new Settings option "Topic" plays all topics mixed (default) or just one. Only this game changed. See CHANGES_UPDATE_339.md.
+
+## Earlier: What's new in 338
+- **QUICK ESTIMATE** has plenty more questions: 23 new kinds of sum (squares, roots, fractions, discounts, time units, averages, factorials ...) and about 110 real-world number questions (heights, distances, planets, body, sports, units), with two new switches in Settings. Only this game changed. See CHANGES_UPDATE_338.md.
+
+## Earlier: What's new in 337
+- **SPOT THE DIFFERENCE** has many more rounds and is much harder: six kinds of round (1, 2 or 3 differences, swapped tiles, two grids, row B backwards), 60 look-alike families (was 8), longer Hard rows, more time for the bigger rounds, and new settings Round type + "Rounds get harder the longer the game runs". Only this game changed. See CHANGES_UPDATE_337.md.
+
+## Earlier: What's new in 336
+- **PEEKABOO** has even more pictures: 761 (was 485) and a sixth category, BODY & CHARACTERS. Only the picture list changed. See CHANGES_UPDATE_336.md.
+
+## Earlier: What's new in 335
+- **PEEKABOO** has many more pictures: 485 instead of 229 (5 categories, each picture with alternative names). Only the picture list changed. See CHANGES_UPDATE_335.md.
+
+## Earlier: What's new in 334
 - **PEEKABOO (`/peekaboo/`)** now plays exactly like platform 11: the picture and the tile grid are drawn (the 328 version never loaded its screen), tiles open at platform 11's pace, same points, same answer matching, empty letter boxes, and platform 11's category rotation (new Categories settings). Only PEEKABOO changed. See CHANGES_UPDATE_334.md.
 
 ## Earlier: What's new in 333
