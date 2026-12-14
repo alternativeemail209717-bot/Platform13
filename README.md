@@ -1,13 +1,26 @@
-# CRAFT platform (compact deploy build of UPDATE_343)
+# CRAFT platform (compact deploy build of UPDATE_347)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 681 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 687 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 343
+## What's new in 347
+- **The password is asked once, at the homepage, once every day.** After the right password every page, game and feature opens freely for 24 hours; the next day the homepage asks again. A direct link to a game does not get around it: without the password it goes to the homepage lock screen. Change the time with `ACCESS_HOURS`. See CHANGES_UPDATE_347.md.
+
+## Earlier: What's new in 346
+- **The whole platform is locked behind a password.** The first screen anyone sees is a blurred, dimmed backdrop with one box asking for the password (`Eleanor0419`); nothing else is visible, and no page, file, API call or live connection works without it. The box masks what is typed (dots), blocks copy / paste / right-click and has no show-password eye, so it is safe to type during a live session. To change the password set `ACCESS_PASSWORD` on the host service. OBS browser sources need the password typed once (Interact). See CHANGES_UPDATE_346.md.
+
+## Earlier: What's new in 345
+- **One LANGUAGE button and one DIFFICULTY button on the top toolbar** of every game that has a language other than English or has difficulty levels, so the host never has to open Settings. LUDO LETTERS, FINDLE and TEAM ARENA were the games still missing them and now have them (the other games already had them). TEAM ARENA's difficulty button appears only for the games that have a Difficulty option. See CHANGES_UPDATE_345.md.
+
+## Earlier: What's new in 344
+- **PEEKABOO: every round is now 25 seconds** (was 40), and it has **221 more pictures: 982 in total** (was 761) plus a new 7th category, **PEOPLE & JOBS** (astronaut, chef, firefighter, doctor, pilot, surfer, yoga ...). New Settings > Categories switch for it.
+- **HISTORY RUSH and SCIENCE RUSH: the error is fixed.** The ~360 extra history and ~450 extra science questions were stored as plain text, so any round that picked one of them could not be built. They are now converted properly (HISTORY RUSH 390 questions, SCIENCE RUSH 491 + the periodic table), and 10 questions that gave their answer away were reworded. Only these three games changed. See CHANGES_UPDATE_344.md.
+
+## Earlier: What's new in 343
 - **YEAR GUESS: every round is now 15 seconds** (was 40 s, and Easy/Hard used to stretch or shrink it - now every difficulty gives exactly the time set; the host can still change it in Settings).
 - **YEAR GUESS has 531 more events: 1,318 in total** (was 787), and two new topics: DISASTERS, EXPLORATION & DISCOVERIES and EVERYDAY LIFE, BRANDS & INVENTIONS. More world history, Malaysia & SE Asia, science, sports finals, films / books / music and famous people too. Only this game changed. See CHANGES_UPDATE_343.md.
 
