@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_347)
+# CRAFT platform (compact deploy build of UPDATE_348)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,10 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 687 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 347
+## What's new in 348
+- New defaults for FLAGLE, BLINDLE, ORACLE, STRUCTLE, TWISTLE, COLORBLINDLE, COLORDLE, TEXTLE, RANGEDLE, CODEDLE, FORBACKLE, SHIFTLE, WORDLE, MINEDLE, EXPANDLE, FINDLE and CROSSDLE (random 4-6 letters, hidden legends / word length panels, starter words, strict fit, FLAGLE timing, FINDLE strip, CROSSDLE Start button). See CHANGES_UPDATE_348.md for the full list.
+
+## Earlier: What's new in 347
 - **The password is asked once, at the homepage, once every day.** After the right password every page, game and feature opens freely for 24 hours; the next day the homepage asks again. A direct link to a game does not get around it: without the password it goes to the homepage lock screen. Change the time with `ACCESS_HOURS`. See CHANGES_UPDATE_347.md.
 
 ## Earlier: What's new in 346
