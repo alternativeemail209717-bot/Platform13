@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_348)
+# CRAFT platform (compact deploy build of UPDATE_349)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,8 +7,15 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 687 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 348
-- New defaults for FLAGLE, BLINDLE, ORACLE, STRUCTLE, TWISTLE, COLORBLINDLE, COLORDLE, TEXTLE, RANGEDLE, CODEDLE, FORBACKLE, SHIFTLE, WORDLE, MINEDLE, EXPANDLE, FINDLE and CROSSDLE (random 4-6 letters, hidden legends / word length panels, starter words, strict fit, FLAGLE timing, FINDLE strip, CROSSDLE Start button). See CHANGES_UPDATE_348.md for the full list.
+## What's new in 349
+- **MINEDLE word length:** random 4-6 letters by default (switch ON, range 4 to 6); when the host switches random off, the fixed length is 5 letters (it used to show the last round's length). See CHANGES_UPDATE_349.md.
+- **TOWNDLE legend:** the default legend is now CITYDLE's 6-entry layout (3 rows x 2 columns: ✓ Right town, # Right state, # Neighbouring district, # Wrong state, ↗ direction, KM distance). See CHANGES_UPDATE_349.md.
+- **WORDLE word length:** random 4-7 letters by default (switch ON, range 4 to 7); when the host switches random off, the fixed length is 5 letters. See CHANGES_UPDATE_349.md.
+- **LINEDLE defaults:** random 4-7 letters (fixed 5), starter word off, and a new default wave panel look (pillar width 10%, line thickness 0.25 px, left letters 20% / 10 px, both waves 4 px lines with 7 px dots). See CHANGES_UPDATE_349.md.
+- **BETWEENDLE defaults:** random 4-15 letters (fixed 5), Stitched design, Card color powder blue, Hidden-word card white. See CHANGES_UPDATE_349.md.
+
+## Earlier: What's new in 348
+- New defaults for FLAGLE, BLINDLE, ORACLE, STRUCTLE, TWISTLE, COLORBLINDLE, COLORDLE, TEXTLE, RANGEDLE, CODEDLE, FORBACKLE, SHIFTLE, WORDLE, MINEDLE, EXPANDLE, SHAPEDLE, COMPARABLE, CITYDLE (legend), FIXLE, FINDLE and CROSSDLE (random 4-6 letters, hidden legends / word length panels, starter words, strict fit, FLAGLE timing, FINDLE strip, CROSSDLE Start button). See CHANGES_UPDATE_348.md for the full list.
 
 ## Earlier: What's new in 347
 - **The password is asked once, at the homepage, once every day.** After the right password every page, game and feature opens freely for 24 hours; the next day the homepage asks again. A direct link to a game does not get around it: without the password it goes to the homepage lock screen. Change the time with `ACCESS_HOURS`. See CHANGES_UPDATE_347.md.
