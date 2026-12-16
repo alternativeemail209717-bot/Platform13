@@ -33,5 +33,5 @@ Files changed: server/linedle/linedle-server.js, server/linedle/public/linedle-g
 ## Also in 349 - BETWEENDLE defaults
 - **Word length**: random **4-15 letters by default** (was 4-12). The "Random length each round" switch is ON and the range reads 4 to 15 when Settings opens (the fixed row used to show first by mistake). When the host switches random off, the **fixed length is 5 letters** (kept separately as `fixedLength`, so it no longer shows the last round's length).
 - **Card design**: "Stitched" is the default design (confirmed, unchanged).
-- **Colors**: "Card color" = **#ADD0DB**, "Hidden-word card color" = **white** (#FFFFFF). "Border / accent color" is still Auto (no value was given for it). A host who already saved a card look keeps it; "Reset" returns to these defaults.
+- **Colors**: "Card color" = **#ADC5DB**, "Hidden-word card color" = **white** (#FFFFFF). "Border / accent color" is still Auto (no value was given for it). A host who already saved a card look keeps it; "Reset" returns to these defaults.
 Files changed: server/betweendle/betweendle-server.js, server/betweendle/public/betweendle-game.js, server/betweendle/public/betweendle-index.html, server/shared/betweendle-settings-store.js.
