@@ -35,3 +35,14 @@ Files changed: server/linedle/linedle-server.js, server/linedle/public/linedle-g
 - **Card design**: "Stitched" is the default design (confirmed, unchanged).
 - **Colors**: "Card color" = **#ADC5DB**, "Hidden-word card color" = **white** (#FFFFFF). "Border / accent color" = **white** (#FFFFFF). A host who already saved a card look keeps it; "Reset" returns to these defaults.
 Files changed: server/betweendle/betweendle-server.js, server/betweendle/public/betweendle-game.js, server/betweendle/public/betweendle-index.html, server/shared/betweendle-settings-store.js.
+
+## Also in 349 - NUMBER BLINDLE defaults and legend
+- **Number length**: random **4-5 digits by default** (was 5-8). The "Random length each round" switch is ON and the range reads 4 to 5 when Settings opens. When the host switches random off, the **fixed length is 5 digits** (kept separately as `fixedLength`, so it no longer shows the last round's length).
+- **Legend** now looks like the host's picture: title "What the colors mean", three "#" chips in 2 columns - green "Digit in correct position", yellow "Digit in wrong position" on the first row, red "Digit not in secret number" on the second. (It used to show "7" chips with long "Green — ..." sentences.) A host who already saved legend settings keeps them; the chip colors stay linked to the game's color settings.
+Files changed: server/numberblindle/numberblindle-server.js, server/numberblindle/public/numberblindle-game.js, server/numberblindle/public/numberblindle-index.html, public/shared/legend.js.
+
+## Also in 349 - COLORDLE and COLORBLINDLE keyboard arrangement
+- The on-screen keyboard keys are now **arranged by color every round**, like the host's example picture: the red letters first, then blue, then yellow, then purple, flowing across the two rows of 13. The letters inside each color group keep the server's shuffled order, so every round gives a different arrangement (not the same keys in the same places).
+- **Nothing else about the keyboard changed**: the same keys, sizes, colors, shades, fonts, spacing and look. Only the position of the keys moves.
+- Before a round starts, or when the host switches "Auto-color keyboard keys" off, the keys stay in plain A-Z order (grouping by color would give the colors away while the keys are plain).
+Files changed: server/colordle/public/colordle-game.js, server/colorblindle/public/colorblindle-game.js.

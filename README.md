@@ -13,6 +13,8 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 - **WORDLE word length:** random 4-7 letters by default (switch ON, range 4 to 7); when the host switches random off, the fixed length is 5 letters. See CHANGES_UPDATE_349.md.
 - **LINEDLE defaults:** random 4-7 letters (fixed 5), starter word off, and a new default wave panel look (pillar width 10%, line thickness 0.25 px, left letters 20% / 10 px, both waves 4 px lines with 7 px dots). See CHANGES_UPDATE_349.md.
 - **BETWEENDLE defaults:** random 4-15 letters (fixed 5), Stitched design, Card color #ADC5DB, Hidden-word card white, Border / accent white. See CHANGES_UPDATE_349.md.
+- **NUMBER BLINDLE defaults:** random 4-5 digits (fixed 5) and the new default legend (3 "#" chips, 2 columns). See CHANGES_UPDATE_349.md.
+- **COLORDLE / COLORBLINDLE keyboard:** the keys are arranged by color each round (red, blue, yellow, purple), same look as before. See CHANGES_UPDATE_349.md.
 
 ## Earlier: What's new in 348
 - New defaults for FLAGLE, BLINDLE, ORACLE, STRUCTLE, TWISTLE, COLORBLINDLE, COLORDLE, TEXTLE, RANGEDLE, CODEDLE, FORBACKLE, SHIFTLE, WORDLE, MINEDLE, EXPANDLE, SHAPEDLE, COMPARABLE, CITYDLE (legend), FIXLE, FINDLE and CROSSDLE (random 4-6 letters, hidden legends / word length panels, starter words, strict fit, FLAGLE timing, FINDLE strip, CROSSDLE Start button). See CHANGES_UPDATE_348.md for the full list.
