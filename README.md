@@ -15,6 +15,7 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 - **BETWEENDLE defaults:** random 4-15 letters (fixed 5), Stitched design, Card color #ADC5DB, Hidden-word card white, Border / accent white. See CHANGES_UPDATE_349.md.
 - **NUMBER BLINDLE defaults:** random 4-5 digits (fixed 5) and the new default legend (3 "#" chips, 2 columns). See CHANGES_UPDATE_349.md.
 - **COLORDLE / COLORBLINDLE keyboard:** the keys are arranged by color each round (every color split across both rows; red, yellow, blue, purple from the left), same look as before. See CHANGES_UPDATE_349.md.
+- **COLORDLE / COLORBLINDLE legend:** forced hidden once (even where it was saved as shown); afterwards the host's choice is kept. See CHANGES_UPDATE_349.md.
 
 ## Earlier: What's new in 348
 - New defaults for FLAGLE, BLINDLE, ORACLE, STRUCTLE, TWISTLE, COLORBLINDLE, COLORDLE, TEXTLE, RANGEDLE, CODEDLE, FORBACKLE, SHIFTLE, WORDLE, MINEDLE, EXPANDLE, SHAPEDLE, COMPARABLE, CITYDLE (legend), FIXLE, FINDLE and CROSSDLE (random 4-6 letters, hidden legends / word length panels, starter words, strict fit, FLAGLE timing, FINDLE strip, CROSSDLE Start button). See CHANGES_UPDATE_348.md for the full list.

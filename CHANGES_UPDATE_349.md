@@ -48,3 +48,10 @@ Files changed: server/numberblindle/numberblindle-server.js, server/numberblindl
 - Before a round starts, or when the host switches "Auto-color keyboard keys" off, the keys stay in plain A-Z order (grouping by color would give the colors away while the keys are plain).
 - To change the left-to-right color order later, edit `KEY_COLOR_ORDER` near the top of the keyboard code in each game's page script.
 Files changed: server/colordle/public/colordle-game.js, server/colorblindle/public/colorblindle-game.js.
+
+## Also in 349 - COLORDLE and COLORBLINDLE legend forced hidden (one time)
+- Both games already started with the legend hidden (update 348), but a host who had saved the legend as "shown" kept seeing it. This update **forces the legend hidden once** for COLORDLE and COLORBLINDLE:
+  - **Server**: the first start after this update switches the saved legend of these two games to hidden and leaves a small marker file (`data/legend-force-hide-349.json`) so it never runs again.
+  - **Browser**: each browser (host panel, OBS, viewers) does the same once for its own remembered copy.
+- After that the host's choice is respected again: switching "Show the legend" on stays on, also after restarts. Other games are not touched. All other legend settings (position, texts, colors...) are kept.
+Files changed: server/shared/legend-hub.js, public/shared/legend.js.
