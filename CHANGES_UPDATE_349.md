@@ -42,7 +42,9 @@ Files changed: server/betweendle/betweendle-server.js, server/betweendle/public/
 Files changed: server/numberblindle/numberblindle-server.js, server/numberblindle/public/numberblindle-game.js, server/numberblindle/public/numberblindle-index.html, public/shared/legend.js.
 
 ## Also in 349 - COLORDLE and COLORBLINDLE keyboard arrangement
-- The on-screen keyboard keys are now **arranged by color every round**, like the host's example picture: the red letters first, then blue, then yellow, then purple, flowing across the two rows of 13. The letters inside each color group keep the server's shuffled order, so every round gives a different arrangement (not the same keys in the same places).
+- The on-screen keyboard keys are **arranged by color every round**, like the host's example picture. **Every color is split across BOTH rows** (about half of its letters on the top row, the rest on the bottom row) and each row reads left to right: **red, yellow, blue, purple** (red is always at the far left of both rows). Both rows always hold 13 keys; a color with an odd number of letters gives its extra key to the top row, then the bottom row, then the top row again, and so on (as in the example).
+- Inside each color the letters keep the server's shuffled order, so every round gives a different arrangement (not the same keys in the same places).
 - **Nothing else about the keyboard changed**: the same keys, sizes, colors, shades, fonts, spacing and look. Only the position of the keys moves.
 - Before a round starts, or when the host switches "Auto-color keyboard keys" off, the keys stay in plain A-Z order (grouping by color would give the colors away while the keys are plain).
+- To change the left-to-right color order later, edit `KEY_COLOR_ORDER` near the top of the keyboard code in each game's page script.
 Files changed: server/colordle/public/colordle-game.js, server/colorblindle/public/colorblindle-game.js.
